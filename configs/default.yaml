@@ -1,0 +1,24 @@
+data_dir: data/raw
+results_dir: results
+
+# 19 large-cap tech names with long histories in the Pubmarks repo.
+# This is a narrow, highly correlated universe; see "Limitations" in the README.
+tickers: [AAPL, MSFT, NVDA, GOOG, META, TSLA, NFLX, ADBE, CRM, ORCL,
+          INTU, ACN, QCOM, LRCX, TSM, SAP, RMD, DELL, UBER]
+
+regime:
+  start: "1990-01-01"      # VIX starts in 1990
+  test_start: "1997-01-01" # first year with >= 7 years of training data
+  end: null                # market file ends 2025-12-19
+  n_states: 2
+  n_init: 5
+  cost_bps: 2              # SPY / index futures
+  vol_target: 0.15
+  max_leverage: 1.5
+
+portfolio:
+  test_start: "2008-01-01"
+  lookback: 252
+  cost_bps: 10
+  cap: 0.25
+  risk_aversion: 3.0

@@ -1,0 +1,19 @@
+[project]
+name = "quantai"
+version = "0.3.0"
+description = "Regime models and portfolio construction, tested walk-forward"
+authors = [{ name = "Aranya Ghosh" }]
+requires-python = ">=3.10"
+license = { text = "MIT" }
+
+[tool.setuptools]
+packages = ["quantai"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 120
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I"]
