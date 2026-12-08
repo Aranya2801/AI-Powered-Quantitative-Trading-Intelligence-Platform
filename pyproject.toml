@@ -11,6 +11,8 @@ packages = ["quantai"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
+# third-party notice from fastapi.testclient, not from this code
+filterwarnings = ["ignore:Using `httpx` with:DeprecationWarning"]
 
 [tool.ruff]
 line-length = 120
