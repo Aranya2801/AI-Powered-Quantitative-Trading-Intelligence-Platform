@@ -1,0 +1,4 @@
+version,sharpe,cagr,max_dd,switches_per_year,days_disagreeing_with_tradeable
+walk_forward + filter (tradeable),0.4023,0.0494,-0.1564,4.3931,0.0000
+full-sample fit + filter,0.3727,0.0473,-0.1526,4.6699,0.0135
+full-sample fit + smoothing,0.9814,0.0923,-0.0758,3.0787,0.0379
